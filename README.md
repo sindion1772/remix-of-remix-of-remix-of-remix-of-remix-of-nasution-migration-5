@@ -36,4 +36,12 @@ All page data, Reel covers, illustrations, favicon, and the Storyline PDF are co
 2. Keep the included `vercel.json` build command: `bun run build`.
 3. Deploy. When Vercel sets its `VERCEL` environment variable, the build automatically uses Nitro's `vercel` preset and generates Vercel's serverless output.
 
-The category recommendation feature uses Lovable AI Gateway. Configure its required gateway credentials in Vercel if you use that feature outside Lovable; the rest of the site does not require them.
+The site has no AI features and does not require AI credentials.
+
+## Content and remixing
+
+Page content, package details, gallery metadata, review covers, menu previews, the banner videos, and icons are stored in the repository (`src/` and `public/`). They travel with a project remix or GitHub export; no media needs to be copied from the original project's storage.
+
+Google Fonts supplies fonts only. Instagram, TikTok, and Threads links open their respective services; linked social posts remain controlled by those services, not this repository.
+
+Run `bunx vitest run src/test/content-portability.test.ts --maxWorkers=2` to check that local media exists and is tracked, and that page content does not reference temporary or project-specific media storage.
