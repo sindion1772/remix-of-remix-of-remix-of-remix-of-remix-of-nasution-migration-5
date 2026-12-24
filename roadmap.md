@@ -136,3 +136,4 @@
 
 - [x] Buat sampul Reels 9:16 dari foto pemilik, blur sinematik, teks Year End Sale dan Discount 60–70% di tengah.
 - [x] Tampilkan sampul Reels Year End Sale (teks kecil) di halaman pratinjau /sampul-year-end-sale.
+- [x] Sampul Reels Year End Sale: teks lebih besar dengan bayangan blur di pinggir teks (mengikuti IMG_6873).
