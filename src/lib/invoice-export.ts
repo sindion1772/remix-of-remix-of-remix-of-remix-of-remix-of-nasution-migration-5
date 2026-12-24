@@ -132,7 +132,11 @@ function getEmbeddedFonts() {
   return embeddedFonts;
 }
 
-export async function downloadInvoice(element: HTMLElement, format: "pdf" | "png") {
+export async function downloadInvoice(
+  element: HTMLElement,
+  format: "pdf" | "png",
+  fileBaseName = "Invoice_Nasution_Boy_3Second",
+) {
   await document.fonts.ready;
   const images = Array.from(element.querySelectorAll("img"));
   await waitForInvoiceImages(images);
@@ -175,11 +179,11 @@ export async function downloadInvoice(element: HTMLElement, format: "pdf" | "png
       compress: true,
     });
     pdf.addImage(image, "PNG", 0, 0, bounds.width, bounds.height);
-    pdf.save("Invoice_Nasution_Boy_3Second.pdf");
+    pdf.save(`${fileBaseName}.pdf`);
   } else {
     const link = document.createElement("a");
     link.href = image;
-    link.download = "Invoice_Nasution_Boy_3Second.png";
+    link.download = `${fileBaseName}.png`;
     link.click();
   }
 }

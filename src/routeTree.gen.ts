@@ -18,6 +18,7 @@ import { Route as ContohLinkBioRouteImport } from './routes/contoh-link-bio'
 import { Route as ContohMenuPdfRouteImport } from './routes/contoh-menu-pdf'
 import { Route as GaleriRouteImport } from './routes/galeri'
 import { Route as Invoice3secondRouteImport } from './routes/invoice-3second'
+import { Route as Invoice3secondGarutRouteImport } from './routes/invoice-3second-garut'
 import { Route as KerjaSamaRouteImport } from './routes/kerja-sama'
 import { Route as ReviewRouteImport } from './routes/review'
 import { Route as StorylineCallumRouteImport } from './routes/storyline-callum'
@@ -67,6 +68,11 @@ const Invoice3secondRoute = Invoice3secondRouteImport.update({
   path: '/invoice-3second',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Invoice3secondGarutRoute = Invoice3secondGarutRouteImport.update({
+  id: '/invoice-3second-garut',
+  path: '/invoice-3second-garut',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const KerjaSamaRoute = KerjaSamaRouteImport.update({
   id: '/kerja-sama',
   path: '/kerja-sama',
@@ -93,6 +99,7 @@ export interface FileRoutesByFullPath {
   '/contoh-menu-pdf': typeof ContohMenuPdfRoute
   '/galeri': typeof GaleriRoute
   '/invoice-3second': typeof Invoice3secondRoute
+  '/invoice-3second-garut': typeof Invoice3secondGarutRoute
   '/kerja-sama': typeof KerjaSamaRoute
   '/review': typeof ReviewRoute
   '/storyline-callum': typeof StorylineCallumRoute
@@ -107,6 +114,7 @@ export interface FileRoutesByTo {
   '/contoh-menu-pdf': typeof ContohMenuPdfRoute
   '/galeri': typeof GaleriRoute
   '/invoice-3second': typeof Invoice3secondRoute
+  '/invoice-3second-garut': typeof Invoice3secondGarutRoute
   '/kerja-sama': typeof KerjaSamaRoute
   '/review': typeof ReviewRoute
   '/storyline-callum': typeof StorylineCallumRoute
@@ -122,6 +130,7 @@ export interface FileRoutesById {
   '/contoh-menu-pdf': typeof ContohMenuPdfRoute
   '/galeri': typeof GaleriRoute
   '/invoice-3second': typeof Invoice3secondRoute
+  '/invoice-3second-garut': typeof Invoice3secondGarutRoute
   '/kerja-sama': typeof KerjaSamaRoute
   '/review': typeof ReviewRoute
   '/storyline-callum': typeof StorylineCallumRoute
@@ -138,6 +147,7 @@ export interface FileRouteTypes {
     | '/contoh-menu-pdf'
     | '/galeri'
     | '/invoice-3second'
+    | '/invoice-3second-garut'
     | '/kerja-sama'
     | '/review'
     | '/storyline-callum'
@@ -152,6 +162,7 @@ export interface FileRouteTypes {
     | '/contoh-menu-pdf'
     | '/galeri'
     | '/invoice-3second'
+    | '/invoice-3second-garut'
     | '/kerja-sama'
     | '/review'
     | '/storyline-callum'
@@ -166,6 +177,7 @@ export interface FileRouteTypes {
     | '/contoh-menu-pdf'
     | '/galeri'
     | '/invoice-3second'
+    | '/invoice-3second-garut'
     | '/kerja-sama'
     | '/review'
     | '/storyline-callum'
@@ -181,6 +193,7 @@ export interface RootRouteChildren {
   ContohMenuPdfRoute: typeof ContohMenuPdfRoute
   GaleriRoute: typeof GaleriRoute
   Invoice3secondRoute: typeof Invoice3secondRoute
+  Invoice3secondGarutRoute: typeof Invoice3secondGarutRoute
   KerjaSamaRoute: typeof KerjaSamaRoute
   ReviewRoute: typeof ReviewRoute
   StorylineCallumRoute: typeof StorylineCallumRoute
@@ -251,6 +264,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Invoice3secondRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/invoice-3second-garut': {
+      id: '/invoice-3second-garut'
+      path: '/invoice-3second-garut'
+      fullPath: '/invoice-3second-garut'
+      preLoaderRoute: typeof Invoice3secondGarutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kerja-sama': {
       id: '/kerja-sama'
       path: '/kerja-sama'
@@ -285,6 +305,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContohMenuPdfRoute: ContohMenuPdfRoute,
   GaleriRoute: GaleriRoute,
   Invoice3secondRoute: Invoice3secondRoute,
+  Invoice3secondGarutRoute: Invoice3secondGarutRoute,
   KerjaSamaRoute: KerjaSamaRoute,
   ReviewRoute: ReviewRoute,
   StorylineCallumRoute: StorylineCallumRoute,
