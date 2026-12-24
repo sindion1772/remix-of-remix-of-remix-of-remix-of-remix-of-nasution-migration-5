@@ -133,3 +133,5 @@
 - [x] Pastikan semua konten tertanam lokal dan siap deploy di Vercel
 - [x] Cari dan perbaiki penyebab konten muncul lama / terasa berat
 - [x] Perbagus halaman Kerja Sama dan samakan dengan layanan (paket review) di beranda
+
+- [x] Buat sampul Reels 9:16 dari foto pemilik, blur sinematik, teks Year End Sale dan Discount 60–70% di tengah.
