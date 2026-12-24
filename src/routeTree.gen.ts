@@ -21,6 +21,7 @@ import { Route as Invoice3secondRouteImport } from './routes/invoice-3second'
 import { Route as Invoice3secondGarutRouteImport } from './routes/invoice-3second-garut'
 import { Route as KerjaSamaRouteImport } from './routes/kerja-sama'
 import { Route as ReviewRouteImport } from './routes/review'
+import { Route as SampulYearEndSaleRouteImport } from './routes/sampul-year-end-sale'
 import { Route as StorylineCallumRouteImport } from './routes/storyline-callum'
 
 const IndexRoute = IndexRouteImport.update({
@@ -83,6 +84,11 @@ const ReviewRoute = ReviewRouteImport.update({
   path: '/review',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SampulYearEndSaleRoute = SampulYearEndSaleRouteImport.update({
+  id: '/sampul-year-end-sale',
+  path: '/sampul-year-end-sale',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const StorylineCallumRoute = StorylineCallumRouteImport.update({
   id: '/storyline-callum',
   path: '/storyline-callum',
@@ -102,6 +108,7 @@ export interface FileRoutesByFullPath {
   '/invoice-3second-garut': typeof Invoice3secondGarutRoute
   '/kerja-sama': typeof KerjaSamaRoute
   '/review': typeof ReviewRoute
+  '/sampul-year-end-sale': typeof SampulYearEndSaleRoute
   '/storyline-callum': typeof StorylineCallumRoute
 }
 export interface FileRoutesByTo {
@@ -117,6 +124,7 @@ export interface FileRoutesByTo {
   '/invoice-3second-garut': typeof Invoice3secondGarutRoute
   '/kerja-sama': typeof KerjaSamaRoute
   '/review': typeof ReviewRoute
+  '/sampul-year-end-sale': typeof SampulYearEndSaleRoute
   '/storyline-callum': typeof StorylineCallumRoute
 }
 export interface FileRoutesById {
@@ -133,6 +141,7 @@ export interface FileRoutesById {
   '/invoice-3second-garut': typeof Invoice3secondGarutRoute
   '/kerja-sama': typeof KerjaSamaRoute
   '/review': typeof ReviewRoute
+  '/sampul-year-end-sale': typeof SampulYearEndSaleRoute
   '/storyline-callum': typeof StorylineCallumRoute
 }
 export interface FileRouteTypes {
@@ -150,6 +159,7 @@ export interface FileRouteTypes {
     | '/invoice-3second-garut'
     | '/kerja-sama'
     | '/review'
+    | '/sampul-year-end-sale'
     | '/storyline-callum'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -165,6 +175,7 @@ export interface FileRouteTypes {
     | '/invoice-3second-garut'
     | '/kerja-sama'
     | '/review'
+    | '/sampul-year-end-sale'
     | '/storyline-callum'
   id:
     | '__root__'
@@ -180,6 +191,7 @@ export interface FileRouteTypes {
     | '/invoice-3second-garut'
     | '/kerja-sama'
     | '/review'
+    | '/sampul-year-end-sale'
     | '/storyline-callum'
   fileRoutesById: FileRoutesById
 }
@@ -196,6 +208,7 @@ export interface RootRouteChildren {
   Invoice3secondGarutRoute: typeof Invoice3secondGarutRoute
   KerjaSamaRoute: typeof KerjaSamaRoute
   ReviewRoute: typeof ReviewRoute
+  SampulYearEndSaleRoute: typeof SampulYearEndSaleRoute
   StorylineCallumRoute: typeof StorylineCallumRoute
 }
 
@@ -285,6 +298,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReviewRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sampul-year-end-sale': {
+      id: '/sampul-year-end-sale'
+      path: '/sampul-year-end-sale'
+      fullPath: '/sampul-year-end-sale'
+      preLoaderRoute: typeof SampulYearEndSaleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/storyline-callum': {
       id: '/storyline-callum'
       path: '/storyline-callum'
@@ -308,6 +328,7 @@ const rootRouteChildren: RootRouteChildren = {
   Invoice3secondGarutRoute: Invoice3secondGarutRoute,
   KerjaSamaRoute: KerjaSamaRoute,
   ReviewRoute: ReviewRoute,
+  SampulYearEndSaleRoute: SampulYearEndSaleRoute,
   StorylineCallumRoute: StorylineCallumRoute,
 }
 export const routeTree = rootRouteImport
